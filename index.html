@@ -1,115 +1,18 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>TreatHouse | Custom Cakes and Buttercream Treats</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TreatHouse | React Landing Page</title>
     <meta
       name="description"
-      content="TreatHouse creates custom buttercream cakes for birthdays, celebrations, and special events."
-    >
-    <link rel="icon" type="image/png" href="assets/treathouse-logo.png">
-    <link rel="apple-touch-icon" href="assets/treathouse-logo.png">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+      content="TreatHouse React landing page with interactive cake and puff puff menu sections."
+    />
+    <link rel="icon" type="image/png" href="/assets/treathouse-logo.png" />
+    <link rel="apple-touch-icon" href="/assets/treathouse-logo.png" />
   </head>
   <body>
-    <header class="site-header" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="TreatHouse home">
-        <img src="assets/treathouse-logo.png" alt="TreatHouse logo">
-      </a>
-      <nav class="nav-links" aria-label="Page sections">
-        <a href="#cakes">Cakes</a>
-        <a href="#prices">Prices</a>
-        <a href="#order">Order</a>
-      </nav>
-      <a class="header-action js-order-link" href="https://wa.me/+2348022089965" aria-label="Order on WhatsApp">Order now</a>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">Custom buttercream cakes</p>
-          <h1 id="hero-title">TreatHouse cakes for birthdays, gifting, and sweet celebrations.</h1>
-          <p class="hero-text">
-            Freshly finished cakes with smooth buttercream, clean piping, and personal messages
-            made for the people and moments you want to celebrate well.
-          </p>
-          <div class="hero-actions" id="order">
-            <a class="button primary js-order-link" href="https://wa.me/+2348022089965">Order on WhatsApp</a>
-            <a class="button secondary" href="#prices">View cake prices</a>
-          </div>
-        </div>
-        <figure class="hero-media">
-          <img src="assets/birthday-cake.png" alt="White and pink TreatHouse birthday cake">
-        </figure>
-      </section>
-
-      <section class="section intro" aria-label="TreatHouse highlights">
-        <div>
-          <span class="stat">6-10"</span>
-          <p>Round buttercream cakes sized for small gatherings and larger celebrations.</p>
-        </div>
-        <div>
-          <span class="stat">1-4</span>
-          <p>Layer options available across each size, from simple gifts to statement cakes.</p>
-        </div>
-        <div>
-          <span class="stat">Fresh</span>
-          <p>Made to order with custom colors, writing, toppers, and finish details.</p>
-        </div>
-      </section>
-
-      <section class="section cakes" id="cakes" aria-labelledby="cakes-title">
-        <div class="section-heading">
-          <p class="eyebrow">Made for your occasion</p>
-          <h2 id="cakes-title">Cake styles customers ask for most.</h2>
-        </div>
-        <div class="cake-grid">
-          <article class="cake-card">
-            <span>01</span>
-            <h3>Birthday Cakes</h3>
-            <p>Classic round cakes with celebratory piping, sprinkles, pearls, and handwritten messages.</p>
-          </article>
-          <article class="cake-card">
-            <span>02</span>
-            <h3>Theme Cakes</h3>
-            <p>Color-led designs for kids, partners, friends, office events, and milestone parties.</p>
-          </article>
-          <article class="cake-card">
-            <span>03</span>
-            <h3>Gift Cakes</h3>
-            <p>Neat, photogenic cakes that travel well and feel personal without being overworked.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section prices" id="prices" aria-labelledby="prices-title">
-        <div class="price-copy">
-          <p class="eyebrow">Buttercream cake prices</p>
-          <h2 id="prices-title">Pick your size and layer count.</h2>
-          <p>
-            Prices start from N16,000 for a 6-inch one-layer cake and scale by size and layers.
-            Share your preferred size, colors, inscription, date, and pickup or delivery details
-            when placing an order.
-          </p>
-          <div class="price-list" aria-label="Starting prices">
-            <div><strong>6 inches</strong><span>from N16,000</span></div>
-            <div><strong>7 inches</strong><span>from N18,500</span></div>
-            <div><strong>8 inches</strong><span>from N24,500</span></div>
-            <div><strong>10 inches</strong><span>from N35,500</span></div>
-          </div>
-        </div>
-        <figure class="price-sheet">
-          <img src="assets/cake-prices.png" alt="TreatHouse buttercream cake price list">
-        </figure>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <img src="assets/treathouse-logo.png" alt="" aria-hidden="true">
-      <p>TreatHouse custom cakes. Freshly made for birthdays, gifting, and celebrations.</p>
-      <a class="js-order-link" href="https://wa.me/+2348022089965">Place an order</a>
-    </footer>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

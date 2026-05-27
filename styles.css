@@ -193,6 +193,61 @@ h3 {
   object-fit: cover;
 }
 
+/* Menu Landing Section Styles */
+.menu-landing {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(320px, 1fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+  margin: 0 auto 64px auto;
+  padding: clamp(34px, 6vw, 86px) clamp(18px, 5vw, 78px);
+  background:
+    linear-gradient(90deg, rgba(2, 5, 13, 0.98) 0%, rgba(2, 5, 13, 0.88) 46%, rgba(5, 21, 46, 0.74) 100%);
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 119, 255, 0.10);
+}
+
+.menu-landing-content {
+  max-width: 600px;
+}
+
+.menu-landing h2 {
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  color: var(--blue);
+  margin-bottom: 18px;
+}
+
+.menu-desc {
+  color: var(--blue-soft);
+  font-size: 1.18rem;
+  margin-bottom: 28px;
+}
+
+.menu-landing-image {
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 32px rgba(0, 119, 255, 0.13);
+}
+
+.menu-landing-image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .menu-landing {
+    grid-template-columns: 1fr;
+    padding: 24px 10px;
+  }
+  .menu-landing-image {
+    margin-top: 24px;
+  }
+}
+
 .section {
   padding: clamp(54px, 8vw, 104px) clamp(18px, 5vw, 78px);
 }
